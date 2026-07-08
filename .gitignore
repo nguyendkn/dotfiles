@@ -1,0 +1,25 @@
+# Secrets — NEVER commit
+secrets.env
+*.env
+!secrets.env.example
+.git-credentials
+hosts.yml
+
+# Machine-specific overrides
+local.zsh
+*.local
+
+# OS junk
+.DS_Store
+*.zwc
+*.zcompdump*
+
+# Large/generated
+node_modules/
+package-lock.json
+
+# Plans (working docs, not code)
+plans/
+
+# Backups (local only)
+.backups/

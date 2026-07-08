@@ -1,0 +1,10 @@
+{
+  "insecure-registries": [
+    "localhost:18080",
+    "0.0.0.0:18080",
+    "harbor.platform.svc.cluster.local:80",
+    "harbor.boltz-one.local",
+    "127.0.0.1:15000",
+    "localhost:15000"
+  ]
+}

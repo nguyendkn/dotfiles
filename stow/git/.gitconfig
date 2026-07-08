@@ -1,0 +1,7 @@
+[credential]
+	helper = store
+[user]
+	name = Dao Khoi Nguyen
+	email = nguyendk9@fpt.com
+[http "https://gitlab.fci.vn"]
+	proxy = http://127.0.0.1:8888

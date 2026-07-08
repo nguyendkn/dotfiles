@@ -1,0 +1,4 @@
+# Docker secrets — never commit
+config.json
+.token_seed
+.token_seed.lock

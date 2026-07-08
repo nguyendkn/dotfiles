@@ -1,0 +1,11 @@
+secrets\.env
+scripts
+plans
+Brewfile
+bootstrap\.sh
+macos-defaults\.sh
+secrets\.env\.example
+README\.md
+LICENSE
+\.gitignore
+\.stow-local-ignore
