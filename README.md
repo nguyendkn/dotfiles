@@ -58,9 +58,11 @@ rm -rf stow/zsh/
 - **Never commit** secrets.env or any file with tokens/keys
 - zsh loads secrets via `source ~/.secrets.env`
 - npmrc gets NPM_TOKEN via `scripts/link-secrets.sh`
-- Claude Code settings.json gets ANTHROPIC_AUTH_TOKEN via `scripts/link-secrets.sh`
-  (template `stow/claude/.claude/settings.json` holds `${ANTHROPIC_AUTH_TOKEN}`;
-  jq injects the real token into `~/.claude/settings.json` as a regular file)
+- Claude Code settings.json gets model/compact-window env vars via
+  `scripts/link-secrets.sh` (template `stow/claude/.claude/settings.json`
+  holds `${VAR}` placeholders; jq injects real values into
+  `~/.claude/settings.json` as a regular file). No proxy/auth-token
+  injection — Claude Code uses the official Anthropic subscription.
 - On new machine: `cp secrets.env.example secrets.env` → fill values → `./scripts/link-secrets.sh`
 
 ## Restore on New Machine
